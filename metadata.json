@@ -1,0 +1,5 @@
+{
+  "name": "SmartType AI Simulator",
+  "description": "A next-word prediction simulator that uses Gemini to generate synthetic training datasets on the fly and tests prediction logic dynamically based on the generated context.",
+  "requestFramePermissions": []
+}
